@@ -1,0 +1,37 @@
+* { box-sizing: border-box; user-select: none; -webkit-user-select: none; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #1c1410; touch-action: none; font: bold 15px "Palatino Linotype", Palatino, Georgia, serif; color: #f6ead0; }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; }
+#hud { pointer-events: none; }
+button { font: inherit; color: #2a1a10; background: #ffce54; border: 2px solid #2a1a10; border-radius: 4px; padding: 11px 20px; cursor: pointer; }
+button:hover:not(:disabled) { background: #ffe08a; }
+button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+button:disabled { opacity: .5; cursor: default; }
+[hidden] { display: none !important; }
+#tugmalar { position: fixed; top: 8px; right: 8px; display: flex; gap: 6px; }
+#tugmalar button { padding: 6px 10px; }
+
+#oyna { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: safe center; gap: 16px; text-align: center; padding: 16px; background: #1c1410cc; overflow: auto; }
+#oyna.menyu { background: linear-gradient(#1c141066, #1c1410d9 45%); }
+#oyna h1 { margin: 0; font-size: clamp(36px, 9vw, 84px); line-height: 1; color: #ffce54; letter-spacing: .04em; text-shadow: 0 4px 0 #7a2a1c, 0 8px 18px #000a; }
+#oyna p { margin: 0; max-width: 900px; line-height: 1.6; white-space: pre-wrap; font-weight: normal; font-size: 16px; text-shadow: 0 1px 3px #000; }
+#tanlov { display: grid; gap: 10px; }
+#kishilar, #darajalar, #amallar { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+#tanlov button, #ikkinchi { background: #4a3323; color: #f6ead0; min-width: 110px; }
+#tanlov button:hover, #ikkinchi:hover { background: #6a4a32; }
+#tanlov button.tanlangan { background: #f6ead0; color: #2a1a10; }
+#boshla { font-size: 18px; }
+#dokon { display: grid; grid-template-columns: repeat(3, 220px); gap: 8px; }
+#dokon button { background: #e9d5a8; line-height: 1.45; padding: 9px 6px; }
+#dokon button:hover:not(:disabled) { background: #fff0c8; }
+#dokon b { color: #9a2c1c; font-size: 18px; }
+#dokon small { font-weight: normal; font-size: 13px; }
+
+#telefon { position: fixed; inset: auto 0 0 0; height: 210px; pointer-events: none; }
+#joystik, #amal button { pointer-events: auto; touch-action: none; }
+#joystik { position: absolute; left: 18px; bottom: 74px; width: 120px; height: 120px; border-radius: 50%; background: #1c141066; border: 3px solid #f6ead088; }
+#joystik i { position: absolute; left: 50%; top: 50%; width: 48px; height: 48px; margin: -24px; border-radius: 50%; background: #ffce54cc; }
+#amal { position: absolute; right: 12px; bottom: 74px; display: grid; grid-template-columns: 92px 92px; gap: 8px; }
+#amal button { padding: 0 4px; height: 44px; font-size: 12px; opacity: .88; }
+#amal button[data-a=ot] { height: 66px; background: #c8402c; color: #fff; font-size: 16px; }
+#amal button[data-a=amal] { height: 66px; background: #f6ead0; }
+@media (max-width: 700px) { #dokon { grid-template-columns: repeat(2, 1fr); font-size: 13px; } #oyna { gap: 11px; } #oyna p { font-size: 14px; } }
