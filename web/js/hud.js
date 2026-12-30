@@ -1,4 +1,5 @@
 // ───────────── EKRANDAGI YOZUVLAR ─────────────
+import { tarjima } from './til.js';
 import { SOZLAMA, OROLLAR, OQLAR } from './sozlama.js';
 import * as Q from './mantiq.js';
 import * as K from './korinish.js';
@@ -18,7 +19,7 @@ function strelka(o, x, y, z, rang, yozuv) {               // ekrandan tashqarida
 }
 
 function qatorla(m, o, eni) {                             // uzun xabarni ekranga sig'adigan qatorlarga bo'ladi
-  c.font = `bold ${o}px "Palatino Linotype", Palatino, Georgia, serif`; const r = ['']; for (const s of m.split(' ')) { const q = r[r.length - 1], y = q ? `${q} ${s}` : s; if (q && c.measureText(y).width > eni) r.push(s); else r[r.length - 1] = y; } return r;
+  c.font = `bold ${o}px "Palatino Linotype", Palatino, Georgia, serif`; const r = ['']; for (const s of tarjima(m).split(' ')) { const q = r[r.length - 1], y = q ? `${q} ${s}` : s; if (q && c.measureText(y).width > eni) r.push(s); else r[r.length - 1] = y; } return r;
 }
 let xabarlar = [], vaqt = 0;
 export function xabarBer(m, s = 3, rang = TILLA) { xabarlar = xabarlar.filter(x => x.m !== m).slice(-1); xabarlar.push({ m, s, rang }); }
