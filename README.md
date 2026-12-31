@@ -1,8 +1,10 @@
 # Qaroqchi — 3D dengiz qaroqchilari o'yini
 
-### ▶ [Brauzerda oʻynash](https://azizbek-170.github.io/qaroqchi-3d/)
+### ▶ [Brauzerda oʻynash](https://qaroqchi-3d.pages.dev/)
 
-[![Qaroqchi oʻyinidan kadr](rasm.jpg)](https://azizbek-170.github.io/qaroqchi-3d/)
+[![Qaroqchi oʻyinidan kadr](rasm.jpg)](https://qaroqchi-3d.pages.dev/)
+
+**Zaxira havola:** https://azizbek-170.github.io/qaroqchi-3d/
 
 **Tillar / Languages / Языки:** O'zbekcha, English, Русский. Til menyudagi tugmalar bilan tanlanadi, matnlar `web/js/tarjima.js` da.
 
